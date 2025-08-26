@@ -1,0 +1,5 @@
+{
+  "name": "SkillBridge Career Coach",
+  "description": "An AI-powered career coach that analyzes your resume, identifies skill gaps based on your target role, and generates a personalized learning path to help you achieve your career goals.",
+  "requestFramePermissions": []
+}
